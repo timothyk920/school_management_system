@@ -1,0 +1,54 @@
+﻿{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h5>Add New Student</h5>
+            </div>
+            <div class="card-body">
+                <form method="POST">
+                    {{ form.hidden_tag() }}
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            {{ form.parent_fullname.label(class="form-label") }}
+                            {{ form.parent_fullname(class="form-control") }}
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            {{ form.parent_email.label(class="form-label") }}
+                            {{ form.parent_email(class="form-control") }}
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            {{ form.parent_phone.label(class="form-label") }}
+                            {{ form.parent_phone(class="form-control") }}
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            {{ form.relationship.label(class="form-label") }}
+                            {{ form.relationship(class="form-select") }}
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            {{ form.child_fullname.label(class="form-label") }}
+                            {{ form.child_fullname(class="form-control") }}
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            {{ form.child_age.label(class="form-label") }}
+                            {{ form.child_age(class="form-control") }}
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            {{ form.child_class.label(class="form-label") }}
+                            {{ form.child_class(class="form-control") }}
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            {{ form.stream.label(class="form-label") }}
+                            {{ form.stream(class="form-control") }}
+                        </div>
+                    </div>
+                    {{ form.submit(class="btn btn-primary") }}
+                    <a href="/students" class="btn btn-secondary">Cancel</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
